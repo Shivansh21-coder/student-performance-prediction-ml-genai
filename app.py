@@ -60,7 +60,7 @@ if st.button("🔎 Predict",use_container_width=True):
     st.write(" 🎯Predicted G3 Marks are : ",prediction[0])
 
     prompt=f"""
-    The students predicted final marks are {prediction[0]/20} out of 20
+    The students predicted final marks are {prediction[0]} out of 20
     Provide:
     1.Classify Performance as Excellent(16-20),good(13-20),average(10-12),needs improvement(0-9)
     2.Five study suggestions
