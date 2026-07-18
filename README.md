@@ -40,7 +40,7 @@ This project predicts a student's final performance based on academic and person
    
 
 ## 📷 Screenshot
-(Add a screenshot of your app here later.)
+![Student Performance Prediction App](Screenshot.png.png)
 
 ## 👨‍💻 Author
 Shivansh Mishra
